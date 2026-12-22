@@ -1,0 +1,12 @@
+hyb a_slow.15                          dev   -108 tr 23 dd1.3 | 72 pnl  -119 exc   153 win 59% tr25 | -0.08:p-235/e327/w67% +0.00:p-72/e-62/w23% +0.08:p340/e-233/w13% avgExc11
+hyb a_slow.15 Ls12/24                  dev   -451 tr 42 dd4.8 | 72 pnl  -134 exc   137 win 71% tr26 | -0.08:p-205/e357/w68% +0.00:p-73/e-62/w25% +0.08:p348/e-225/w10% avgExc23
+hyb a_slow.15 updown.5                 dev   -251 tr 49 dd2.6 | 72 pnl  -141 exc   130 win 59% tr32 | -0.08:p-254/e308/w72% +0.00:p-62/e-51/w27% +0.08:p363/e-210/w13% avgExc15
+hyb a_slow.15 thr.03                   dev   -108 tr 23 dd1.3 | 72 pnl  -119 exc   153 win 59% tr24 | -0.08:p-234/e327/w67% +0.00:p-72/e-62/w23% +0.08:p340/e-233/w13% avgExc11
+hyb a_slow.15 init.3                   dev   -173 tr 30 dd1.9 | 72 pnl  -126 exc   146 win 59% tr26 | -0.08:p-243/e319/w68% +0.00:p-66/e-55/w25% +0.08:p357/e-216/w15% avgExc16
+hyb a_slow.15 H12                      dev   -109 tr 21 dd1.3 | 72 pnl  -102 exc   170 win 65% tr20 | -0.08:p-191/e371/w65% +0.00:p-80/e-69/w27% +0.08:p298/e-275/w12% avgExc9
+hyb a_slow.15 first12                  dev   -193 tr 24 dd2.1 | 72 pnl   -81 exc   190 win 71% tr22 | -0.08:p-211/e351/w67% +0.00:p-59/e-49/w27% +0.08:p303/e-269/w10% avgExc11
+hyb a_slow.15 ebase.6                  dev   -108 tr 23 dd1.3 | 72 pnl  -118 exc   154 win 59% tr25 | -0.08:p-235/e327/w67% +0.00:p-72/e-62/w23% +0.08:p339/e-233/w13% avgExc11
+hyb a_slow.15 ebase.8 eslope.5         dev   -108 tr 23 dd1.3 | 72 pnl  -120 exc   152 win 59% tr26 | -0.08:p-235/e327/w67% +0.00:p-72/e-62/w23% +0.08:p340/e-233/w13% avgExc11
+hyb a_slow.15 Ls9/18                   dev   -108 tr 23 dd1.3 | 72 pnl  -142 exc   130 win 59% tr25 | -0.08:p-248/e314/w67% +0.00:p-87/e-76/w22% +0.08:p331/e-242/w10% avgExc-2
+hyb combo                              dev   -129 tr 25 dd1.5 | 72 pnl  -126 exc   146 win 53% tr27 | -0.08:p-261/e301/w67% +0.00:p-77/e-67/w23% +0.08:p364/e-209/w13% avgExc8
+slow a.25 ref                          dev   -143 tr 16 dd1.9 | 72 pnl   -68 exc   203 win 76% tr18 | -0.08:p-125/e437/w82% +0.00:p-10/e1/w40% +0.08:p175/e-398/w20% avgExc13
