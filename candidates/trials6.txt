@@ -1,0 +1,13 @@
+v2 scorew0.6                           dev   -458 tr 34 dd5.6 | 72 pnl  -183 exc    89 win 71% tr29 | -0.08:p-375/e187/w73% +0.00:p-39/e-29/w33% +0.08:p393/e-180/w12% avgExc-7
+v2 scorew1.0                           dev   -456 tr 36 dd5.6 | 72 pnl  -181 exc    91 win 71% tr30 | -0.08:p-374/e188/w73% +0.00:p-39/e-28/w33% +0.08:p396/e-177/w10% avgExc-6
+v2 scorew1.5                           dev   -423 tr 37 dd5.4 | 72 pnl  -180 exc    92 win 65% tr31 | -0.08:p-373/e189/w73% +0.00:p-43/e-33/w30% +0.08:p390/e-183/w10% avgExc-9
+hybrid base                            dev   -208 tr 31 dd2.4 | 72 pnl  -140 exc   132 win 59% tr31 | -0.08:p-264/e298/w68% +0.00:p-51/e-41/w30% +0.08:p355/e-218/w13% avgExc13
+hybrid up/down .5                      dev   -298 tr 48 dd3.4 | 72 pnl  -145 exc   126 win 59% tr36 | -0.08:p-269/e293/w70% +0.00:p-47/e-37/w30% +0.08:p371/e-201/w13% avgExc18
+hybrid up/down 1                       dev   -208 tr 31 dd2.4 | 72 pnl  -151 exc   120 win 65% tr28 | -0.08:p-266/e296/w63% +0.00:p-65/e-54/w27% +0.08:p355/e-218/w13% avgExc8
+hybrid init.35                         dev   -214 tr 40 dd2.4 | 72 pnl  -143 exc   129 win 65% tr33 | -0.08:p-275/e287/w68% +0.00:p-51/e-41/w28% +0.08:p374/e-199/w15% avgExc16
+hybrid init.1                          dev   -124 tr 33 dd1.5 | 72 pnl  -131 exc   140 win 53% tr33 | -0.08:p-260/e302/w68% +0.00:p-59/e-48/w32% +0.08:p340/e-233/w12% avgExc7
+hybrid H12                             dev   -242 tr 24 dd2.7 | 72 pnl  -130 exc   141 win 65% tr23 | -0.08:p-251/e311/w63% +0.00:p-68/e-58/w30% +0.08:p319/e-254/w15% avgExc-0
+hybrid Ls12/24                         dev   -437 tr 32 dd4.7 | 72 pnl  -150 exc   121 win 59% tr28 | -0.08:p-244/e318/w68% +0.00:p-62/e-51/w27% +0.08:p367/e-206/w12% avgExc20
+hybrid a_slow.15                       dev   -172 tr 14 dd2.2 | 72 pnl  -127 exc   145 win 59% tr20 | -0.08:p-255/e307/w70% +0.00:p-55/e-45/w32% +0.08:p346/e-227/w17% avgExc12
+hybrid expo_down.15 up.98              dev   -223 tr 31 dd2.7 | 72 pnl  -145 exc   126 win 59% tr29 | -0.08:p-285/e276/w70% +0.00:p-56/e-45/w30% +0.08:p371/e-202/w13% avgExc10
+hybrid scorew.8                        dev   -223 tr 29 dd2.5 | 72 pnl  -143 exc   128 win 53% tr33 | -0.08:p-278/e284/w68% +0.00:p-57/e-46/w30% +0.08:p356/e-217/w12% avgExc7
