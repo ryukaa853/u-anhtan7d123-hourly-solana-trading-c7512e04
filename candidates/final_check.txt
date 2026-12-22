@@ -1,0 +1,12 @@
+== SEED=3 BLOCK=4
+buy-and-hold                           dev   -869 tr 14 dd10.9 | 72 pnl  -272 exc     0 win  0% tr14 | -0.08:p-423/e0/w0% +0.00:p136/e0/w0% +0.08:p728/e0/w0% avgExc0
+CHOSEN hyb first9 init.25              dev   -199 tr 25 dd2.2 | 72 pnl   -91 exc   181 win 76% tr24 | -0.08:p-178/e245/w55% +0.00:p82/e-53/w28% +0.08:p482/e-245/w18% avgExc-18
+slow a.25 ref                          dev   -143 tr 16 dd1.9 | 72 pnl   -68 exc   203 win 76% tr18 | -0.08:p-95/e328/w70% +0.00:p39/e-97/w33% +0.08:p221/e-507/w18% avgExc-92
+== SEED=23 BLOCK=12
+buy-and-hold                           dev   -869 tr 14 dd10.9 | 72 pnl  -272 exc     0 win  0% tr14 | -0.08:p-500/e0/w0% +0.00:p55/e0/w0% +0.08:p643/e0/w0% avgExc0
+CHOSEN hyb first9 init.25              dev   -199 tr 25 dd2.2 | 72 pnl   -91 exc   181 win 76% tr24 | -0.08:p-219/e281/w70% +0.00:p0/e-55/w22% +0.08:p395/e-248/w13% avgExc-7
+slow a.25 ref                          dev   -143 tr 16 dd1.9 | 72 pnl   -68 exc   203 win 76% tr18 | -0.08:p-117/e383/w85% +0.00:p7/e-48/w37% +0.08:p183/e-460/w15% avgExc-42
+== SEED=11 BLOCK=6
+buy-and-hold                           dev   -869 tr 14 dd10.9 | 72 pnl  -272 exc     0 win  0% tr14 | -0.08:p-562/e0/w0% +0.00:p-11/e0/w0% +0.08:p573/e0/w0% avgExc0
+CHOSEN hyb first9 init.25              dev   -199 tr 25 dd2.2 | 72 pnl   -91 exc   181 win 76% tr24 | -0.08:p-220/e342/w67% +0.00:p-81/e-70/w25% +0.08:p334/e-239/w17% avgExc11
+slow a.25 ref                          dev   -143 tr 16 dd1.9 | 72 pnl   -68 exc   203 win 76% tr18 | -0.08:p-125/e437/w82% +0.00:p-10/e1/w40% +0.08:p175/e-398/w20% avgExc13
