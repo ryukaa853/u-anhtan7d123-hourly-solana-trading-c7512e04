@@ -1,0 +1,37 @@
+buy-and-hold                           dev   -869 tr 14 dd10.9 | 72 pnl  -272 exc     0 win  0% tr14
+gate ema3/8 H1                         dev   -943 tr202 dd10.1 | 72 pnl  -790 exc  -518 win  6% tr193
+gate ema4/12 H1                        dev   -814 tr171 dd8.5 | 72 pnl  -718 exc  -447 win 12% tr162
+gate ema6/18 H1                        dev   -697 tr126 dd7.0 | 72 pnl  -542 exc  -270 win 35% tr136
+gate ema8/24 H1                        dev   -681 tr 63 dd6.8 | 72 pnl  -482 exc  -211 win 35% tr104
+gate ema3/12 H1                        dev   -991 tr172 dd10.4 | 72 pnl  -770 exc  -498 win  6% tr168
+gate ema5/15 H1                        dev   -718 tr136 dd7.2 | 72 pnl  -661 exc  -389 win 35% tr143
+gate ema4/12 H2                        dev   -980 tr 95 dd10.0 | 72 pnl  -414 exc  -142 win 41% tr84
+gate ema4/12 H3                        dev  -1025 tr103 dd10.3 | 72 pnl  -385 exc  -113 win 41% tr81
+gate ema4/12 H6                        dev  -1128 tr 62 dd11.4 | 72 pnl  -391 exc  -119 win 41% tr57
+gate mom                               dev  -1036 tr222 dd11.2 | 72 pnl  -856 exc  -585 win  0% tr194
+gate price_ema                         dev  -1105 tr188 dd11.1 | 72 pnl -1223 exc  -952 win  0% tr192
+gate blend                             dev   -895 tr189 dd9.3 | 72 pnl  -971 exc  -699 win  0% tr188
+gate ema init0                         dev   -734 tr157 dd8.5 | 72 pnl  -720 exc  -448 win 24% tr151
+gate ema init0.15                      dev   -773 tr171 dd8.5 | 72 pnl  -721 exc  -450 win 18% tr162
+gate ema init0.5                       dev   -868 tr171 dd8.7 | 72 pnl  -733 exc  -461 win 12% tr161
+gate ema init0.9                       dev   -979 tr171 dd9.8 | 72 pnl  -769 exc  -498 win  0% tr164
+gate perpick0.14                       dev   -514 tr 68 dd5.4 | 72 pnl  -274 exc    -3 win 53% tr62
+gate perpick0.20                       dev  -1107 tr132 dd11.6 | 72 pnl  -827 exc  -555 win 18% tr110
+gate perpick0.24                       dev  -1540 tr146 dd16.0 | 72 pnl -1082 exc  -810 win  0% tr122
+gate hyst0.1                           dev   -631 tr139 dd6.7 | 72 pnl  -538 exc  -266 win 35% tr144
+gate hyst0.25                          dev   -899 tr115 dd9.0 | 72 pnl  -563 exc  -292 win 35% tr127
+gate alpha0.6 thr0.02                  dev   -718 tr185 dd7.9 | 72 pnl  -363 exc   -91 win 47% tr177
+gate alpha0.5 thr0.015                 dev   -645 tr209 dd7.0 | 72 pnl  -320 exc   -48 win 47% tr192
+gate invvol.5 scorew.2                 dev   -798 tr177 dd8.3 | 72 pnl  -620 exc  -348 win 24% tr168
+regime base                            dev   -629 tr 81 dd7.7 | 72 pnl  -223 exc    48 win 53% tr58
+regime H3                              dev   -644 tr120 dd8.1 | 72 pnl  -248 exc    23 win 47% tr92
+regime H12                             dev   -466 tr 46 dd5.6 | 72 pnl  -187 exc    84 win 71% tr40
+regime aggressive                      dev   -629 tr 82 dd6.8 | 72 pnl  -217 exc    55 win 41% tr63
+regime mild                            dev   -641 tr 70 dd8.9 | 72 pnl  -231 exc    40 win 59% tr50
+regime init0                           dev   -544 tr 73 dd7.6 | 72 pnl  -212 exc    59 win 53% tr52
+regime init.6                          dev   -725 tr 84 dd8.1 | 72 pnl  -233 exc    38 win 53% tr57
+regime L12/24                          dev   -707 tr 84 dd7.9 | 72 pnl  -223 exc    48 win 59% tr57
+regime L3/9                            dev   -626 tr 71 dd8.2 | 72 pnl  -225 exc    47 win 53% tr60
+regime top5                            dev   -547 tr 80 dd7.3 | 72 pnl  -262 exc    10 win 41% tr78
+regime alpha1                          dev   -664 tr 60 dd8.3 | 72 pnl  -263 exc     8 win 41% tr51
+dip tilt                               dev   -640 tr141 dd10.2 | 72 pnl  -257 exc    14 win 47% tr88
