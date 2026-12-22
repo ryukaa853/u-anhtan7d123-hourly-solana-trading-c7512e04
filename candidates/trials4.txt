@@ -1,0 +1,26 @@
+v2 base                                dev   -647 tr 96 dd7.7 | 72 pnl  -241 exc    30 win 53% tr74
+v2 H3                                  dev   -634 tr137 dd7.7 | 72 pnl  -268 exc     4 win 47% tr118
+v2 H12                                 dev   -491 tr 54 dd5.9 | 72 pnl  -197 exc    75 win 71% tr46
+v2 first3                              dev   -666 tr100 dd7.7 | 72 pnl  -240 exc    31 win 47% tr75
+v2 first12 H12                         dev   -646 tr 60 dd7.9 | 72 pnl  -195 exc    77 win 59% tr42
+v2 a_expo.5                            dev   -541 tr 87 dd6.6 | 72 pnl  -201 exc    70 win 65% tr66
+v2 a_expo1                             dev   -712 tr 90 dd8.4 | 72 pnl  -268 exc     4 win 53% tr77
+v2 up.9 down.9 tilt.2                  dev   -665 tr 91 dd8.0 | 72 pnl  -252 exc    19 win 53% tr76
+v2 asym up.6 down1                     dev   -608 tr 90 dd7.1 | 72 pnl  -219 exc    52 win 53% tr72
+v2 asym up1 down.6                     dev   -663 tr 93 dd8.1 | 72 pnl  -253 exc    19 win 53% tr73
+v2 init.15                             dev   -579 tr104 dd7.5 | 72 pnl  -231 exc    40 win 53% tr74
+v2 init.6                              dev   -730 tr104 dd8.0 | 72 pnl  -255 exc    17 win 53% tr73
+v2 init.9                              dev   -823 tr101 dd9.0 | 72 pnl  -275 exc    -3 win 47% tr73
+v2 expo.7/.55/.02                      dev   -561 tr108 dd5.8 | 72 pnl  -234 exc    37 win 53% tr77
+v2 expo.9/.35/.2                       dev   -689 tr 93 dd8.9 | 72 pnl  -242 exc    29 win 65% tr67
+v2 Ls12/24                             dev   -708 tr 84 dd8.0 | 72 pnl  -233 exc    38 win 47% tr65
+v2 Ls3/12                              dev   -510 tr 97 dd6.3 | 72 pnl  -215 exc    56 win 59% tr68
+v2 Ls6/12/24                           dev   -740 tr 75 dd8.6 | 72 pnl  -243 exc    29 win 47% tr64
+v2 score mean                          dev   -659 tr 95 dd7.8 | 72 pnl  -243 exc    28 win 47% tr72
+v2 score blend                         dev   -653 tr 97 dd7.7 | 72 pnl  -243 exc    28 win 47% tr73
+v2 breadth                             dev   -480 tr102 dd5.1 | 72 pnl  -227 exc    45 win 53% tr74
+v2 thr.02                              dev   -620 tr 72 dd7.6 | 72 pnl  -231 exc    40 win 53% tr58
+v2 thr.005                             dev   -645 tr103 dd7.6 | 72 pnl  -241 exc    31 win 53% tr81
+v2 voladj.5                            dev   -578 tr101 dd6.6 | 72 pnl  -251 exc    21 win 59% tr74
+v2 scorew0                             dev   -638 tr 98 dd7.6 | 72 pnl  -240 exc    31 win 53% tr74
+v2 scorew.6                            dev   -660 tr 90 dd7.8 | 72 pnl  -243 exc    28 win 53% tr72
