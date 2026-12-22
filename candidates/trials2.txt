@@ -1,0 +1,47 @@
+prior-like H12 a.5                     dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+H8 first4                              dev   -355 tr 42 dd4.7 | 72 pnl  -177 exc    95 win 65% tr41
+H12 first6                             dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+H18 first6                             dev   -315 tr 29 dd4.4 | 72 pnl  -152 exc   119 win 76% tr29
+H24 first12                            dev   -335 tr 28 dd4.7 | 72 pnl  -139 exc   133 win 71% tr25
+H12 first12                            dev   -372 tr 43 dd5.1 | 72 pnl  -144 exc   127 win 71% tr32
+H6 first6                              dev   -469 tr 55 dd6.1 | 72 pnl  -181 exc    90 win 65% tr43
+alpha0.35 thr0.015                     dev   -371 tr 27 dd5.0 | 72 pnl  -146 exc   125 win 76% tr27
+alpha0.35 thr0.03                      dev   -299 tr 19 dd4.0 | 72 pnl  -119 exc   153 win 76% tr19
+alpha0.5 thr0.015                      dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+alpha0.5 thr0.03                       dev   -374 tr 22 dd5.1 | 72 pnl  -157 exc   115 win 65% tr23
+alpha0.7 thr0.015                      dev   -485 tr 42 dd5.9 | 72 pnl  -182 exc    89 win 65% tr37
+alpha0.7 thr0.03                       dev   -470 tr 30 dd6.0 | 72 pnl  -178 exc    94 win 65% tr28
+alpha1.0 thr0.015                      dev   -511 tr 55 dd6.4 | 72 pnl  -208 exc    63 win 71% tr43
+alpha1.0 thr0.03                       dev   -531 tr 40 dd6.3 | 72 pnl  -209 exc    63 win 59% tr33
+expo 0.6/0.35/0.1                      dev   -368 tr 31 dd4.6 | 72 pnl  -139 exc   132 win 65% tr30
+expo 0.6/0.5/0.05                      dev   -398 tr 46 dd4.6 | 72 pnl  -141 exc   130 win 65% tr35
+expo 0.75/0.5/0.1                      dev   -453 tr 42 dd5.5 | 72 pnl  -164 exc   108 win 71% tr35
+expo 0.9/0.35/0.4                      dev   -508 tr 39 dd6.8 | 72 pnl  -186 exc    85 win 71% tr34
+expo 0.75/0.2/0.4                      dev   -435 tr 31 dd6.0 | 72 pnl  -165 exc   107 win 71% tr31
+expo 0.85/0.45/0.2                     dev   -476 tr 36 dd6.1 | 72 pnl  -176 exc    95 win 65% tr35
+init0                                  dev   -330 tr 36 dd5.1 | 72 pnl  -143 exc   128 win 71% tr30
+init0.15                               dev   -385 tr 40 dd5.3 | 72 pnl  -153 exc   118 win 71% tr34
+init0.3                                dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+init0.5                                dev   -529 tr 35 dd6.6 | 72 pnl  -183 exc    89 win 65% tr31
+init0.7                                dev   -608 tr 40 dd7.3 | 72 pnl  -200 exc    71 win 76% tr30
+Ls(6, 18)                              dev   -428 tr 36 dd5.4 | 72 pnl  -164 exc   107 win 76% tr33
+Ls(9, 18)                              dev   -423 tr 41 dd5.4 | 72 pnl  -162 exc   109 win 71% tr32
+Ls(12, 24)                             dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+Ls(18, 36)                             dev   -348 tr 33 dd4.4 | 72 pnl  -158 exc   114 win 71% tr31
+Ls(6, 12, 24)                          dev   -438 tr 36 dd5.6 | 72 pnl  -168 exc   104 win 76% tr33
+Ls(24,)                                dev   -396 tr 34 dd5.0 | 72 pnl  -163 exc   108 win 71% tr34
+scorew0 invvol0.5                      dev   -435 tr 34 dd5.7 | 72 pnl  -159 exc   112 win 71% tr32
+scorew0.15 invvol0.5                   dev   -440 tr 35 dd5.7 | 72 pnl  -163 exc   109 win 65% tr32
+scorew0.3 invvol0.5                    dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+scorew0.5 invvol0.5                    dev   -427 tr 36 dd5.5 | 72 pnl  -168 exc   104 win 65% tr35
+scorew0.3 invvol0                      dev   -448 tr 36 dd5.7 | 72 pnl  -170 exc   102 win 59% tr34
+scorew0.3 invvol0.25                   dev   -449 tr 36 dd5.8 | 72 pnl  -167 exc   104 win 65% tr33
+scorew0.3 invvol0.8                    dev   -438 tr 34 dd5.7 | 72 pnl  -164 exc   108 win 65% tr32
+topk4                                  dev   -444 tr 56 dd5.0 | 72 pnl  -180 exc    92 win 65% tr45
+topk5                                  dev   -408 tr 50 dd4.9 | 72 pnl  -180 exc    92 win 65% tr43
+topk6                                  dev   -408 tr 44 dd5.0 | 72 pnl  -173 exc    99 win 65% tr39
+topk7                                  dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+late60                                 dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+late66                                 dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33
+late70                                 dev   -459 tr 44 dd5.9 | 72 pnl  -166 exc   105 win 65% tr34
+late999                                dev   -459 tr 44 dd5.9 | 72 pnl  -166 exc   105 win 65% tr34
