@@ -1,0 +1,9 @@
+hyb base a_slow.15                     dev   -108 tr 23 dd1.3 | 72 pnl  -119 exc   153 win 59% tr25 | -0.08:p-235/e327/w67% +0.00:p-72/e-62/w23% +0.08:p340/e-233/w13% avgExc11
+hyb first12                            dev   -193 tr 24 dd2.1 | 72 pnl   -81 exc   190 win 71% tr22 | -0.08:p-211/e351/w67% +0.00:p-59/e-49/w27% +0.08:p303/e-269/w10% avgExc11
+hyb first12 H12                        dev   -193 tr 24 dd2.1 | 72 pnl   -96 exc   176 win 71% tr19 | -0.08:p-209/e353/w67% +0.00:p-68/e-57/w25% +0.08:p291/e-282/w12% avgExc5
+hyb first12 init.3                     dev   -295 tr 27 dd3.2 | 72 pnl   -97 exc   174 win 71% tr23 | -0.08:p-223/e339/w68% +0.00:p-49/e-39/w28% +0.08:p327/e-246/w13% avgExc18
+hyb first9                             dev   -159 tr 21 dd1.8 | 72 pnl   -79 exc   192 win 71% tr24 | -0.08:p-213/e349/w67% +0.00:p-84/e-74/w25% +0.08:p324/e-249/w15% avgExc9
+hyb a_slow.25 first12                  dev   -247 tr 42 dd2.6 | 72 pnl  -103 exc   168 win 65% tr28 | -0.08:p-231/e331/w67% +0.00:p-60/e-49/w28% +0.08:p310/e-263/w13% avgExc6
+hyb updown.6 first12                   dev   -330 tr 50 dd3.4 | 72 pnl  -106 exc   166 win 65% tr27 | -0.08:p-240/e321/w70% +0.00:p-43/e-32/w28% +0.08:p311/e-262/w10% avgExc9
+hyb scorew.7 first12                   dev   -214 tr 27 dd2.3 | 72 pnl   -89 exc   183 win 71% tr24 | -0.08:p-214/e348/w67% +0.00:p-63/e-52/w28% +0.08:p302/e-271/w10% avgExc8
+slow a.25 ref                          dev   -143 tr 16 dd1.9 | 72 pnl   -68 exc   203 win 76% tr18 | -0.08:p-125/e437/w82% +0.00:p-10/e1/w40% +0.08:p175/e-398/w20% avgExc13
