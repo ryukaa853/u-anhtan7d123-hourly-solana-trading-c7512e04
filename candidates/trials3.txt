@@ -1,0 +1,14 @@
+prior                                  dev   -443 tr 35 dd5.7 | 72 pnl  -165 exc   107 win 65% tr33 | -0.08:p-344/e218/w77% +0.00:p-41/e-31/w30% +0.08:p375/e-198/w15% avgExc-4
+slow a.35 thr.03                       dev   -299 tr 19 dd4.0 | 72 pnl  -119 exc   153 win 76% tr19 | -0.08:p-239/e322/w80% +0.00:p-18/e-8/w35% +0.08:p288/e-284/w20% avgExc10
+slow+init.15                           dev   -230 tr 22 dd3.3 | 72 pnl  -108 exc   164 win 76% tr22 | -0.08:p-211/e351/w78% +0.00:p-30/e-20/w37% +0.08:p247/e-326/w17% avgExc1
+slow+init0                             dev   -164 tr 19 dd2.6 | 72 pnl   -86 exc   185 win 76% tr17 | -0.08:p-186/e375/w78% +0.00:p-37/e-26/w37% +0.08:p216/e-357/w18% avgExc-3
+H18 slow init.15                       dev   -158 tr 16 dd2.1 | 72 pnl   -92 exc   179 win 82% tr20 | -0.08:p-188/e374/w82% +0.00:p-17/e-6/w37% +0.08:p242/e-331/w20% avgExc12
+H24f12 slow init.15                    dev   -176 tr 19 dd2.4 | 72 pnl   -80 exc   191 win 71% tr20 | -0.08:p-173/e389/w82% +0.00:p-32/e-21/w37% +0.08:p200/e-373/w17% avgExc-2
+expo.6 slow init.15                    dev   -169 tr 19 dd2.4 | 72 pnl   -83 exc   189 win 76% tr19 | -0.08:p-167/e394/w78% +0.00:p-26/e-16/w37% +0.08:p224/e-348/w18% avgExc10
+expo.85/.45 slow init.15               dev   -242 tr 22 dd3.5 | 72 pnl  -119 exc   153 win 71% tr23 | -0.08:p-238/e324/w77% +0.00:p-31/e-21/w37% +0.08:p250/e-323/w17% avgExc-7
+expo.75/.5/.1 slow init.15             dev   -239 tr 23 dd3.5 | 72 pnl  -110 exc   162 win 71% tr22 | -0.08:p-215/e347/w78% +0.00:p-31/e-20/w37% +0.08:p244/e-329/w17% avgExc-1
+L18/36 slow init.15                    dev   -122 tr 15 dd1.6 | 72 pnl   -95 exc   177 win 76% tr21 | -0.08:p-205/e357/w80% +0.00:p-31/e-21/w33% +0.08:p248/e-325/w17% avgExc4
+L6/18 slow init.15                     dev   -244 tr 21 dd3.2 | 72 pnl  -101 exc   171 win 76% tr21 | -0.08:p-223/e339/w80% +0.00:p-32/e-22/w37% +0.08:p244/e-329/w17% avgExc-4
+a.5 thr.03 init.15                     dev   -352 tr 28 dd5.0 | 72 pnl  -147 exc   124 win 71% tr25 | -0.08:p-299/e263/w77% +0.00:p-42/e-31/w33% +0.08:p324/e-249/w17% avgExc-6
+a.35 thr.02 init.15                    dev   -291 tr 28 dd4.1 | 72 pnl  -128 exc   144 win 76% tr28 | -0.08:p-262/e300/w77% +0.00:p-41/e-30/w32% +0.08:p285/e-288/w17% avgExc-6
+a.25 thr.03 init.15                    dev   -143 tr 16 dd1.9 | 72 pnl   -68 exc   203 win 76% tr18 | -0.08:p-125/e437/w82% +0.00:p-10/e1/w40% +0.08:p175/e-398/w20% avgExc13
